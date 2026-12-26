@@ -5,7 +5,7 @@
 ## Install the beta
 
 ```sh
-brew install --cask nikhilbadyal/hopkeeper/hopkeeper@beta
+brew install --cask hopkeeper/hopkeeper/hopkeeper@beta
 ```
 
 Apple has not checked the app yet, so macOS blocks the first start. Open Hopkeeper once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
@@ -13,7 +13,7 @@ Apple has not checked the app yet, so macOS blocks the first start. Open Hopkeep
 ## Update
 
 ```sh
-brew upgrade --cask nikhilbadyal/hopkeeper/hopkeeper@beta
+brew upgrade --cask hopkeeper/hopkeeper/hopkeeper@beta
 ```
 
 ## Remove
