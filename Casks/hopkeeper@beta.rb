@@ -2,7 +2,7 @@ cask "hopkeeper@beta" do
   version "1.2.0-beta.7"
   sha256 "b7c758afdb5aa2645b0a38c214be2781f76c70b763fd09ed457fc79b06c6c041"
 
-  url "https://github.com/nikhilbadyal/homebrew-hopkeeper/releases/download/v#{version}/hopkeeper-#{version}-universal.dmg"
+  url "https://github.com/Hopkeeper/homebrew-hopkeeper/releases/download/v#{version}/hopkeeper-#{version}-universal.dmg"
   name "Hopkeeper"
   desc "SSH config editor, key manager and tunnel runner"
   homepage "https://hopkeeper.app/"
