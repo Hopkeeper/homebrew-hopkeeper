@@ -12,8 +12,8 @@ cask "hopkeeper@beta" do
   app "Hopkeeper.app"
 
   caveats <<~EOS
-    Apple has not checked this app yet, so macOS blocks the first start.
-    Open Hopkeeper once, then go to System Settings > Privacy & Security
-    and click Open Anyway.
+    Apple has not checked this app, so macOS blocks the first start.
+    Open Hopkeeper once and close the message. Then go to
+    System Settings > Privacy & Security, click Open Anyway and confirm.
   EOS
 end
