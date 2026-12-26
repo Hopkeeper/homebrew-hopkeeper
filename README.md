@@ -8,7 +8,7 @@
 brew install --cask hopkeeper/hopkeeper/hopkeeper@beta
 ```
 
-Apple has not checked the app yet, so macOS blocks the first start. Open Hopkeeper once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
+Apple has not checked the app, so macOS blocks the first start. Open Hopkeeper once and close the message. Then go to **System Settings > Privacy & Security**, click **Open Anyway** and confirm.
 
 ## Update
 
