@@ -24,4 +24,10 @@ brew uninstall --cask hopkeeper@beta
 
 Your SSH files and the settings of the app stay.
 
+## Bugs and requests
+
+Report a bug or ask for a feature in [Hopkeeper/feedback](https://github.com/Hopkeeper/feedback), not in this repository. For anything you do not want to post in public, write to [contact@hopkeeper.app](mailto:contact@hopkeeper.app).
+
+## Casks
+
 The files in `Casks` are written by the release workflow of Hopkeeper. Do not edit them by hand.
