@@ -1,6 +1,6 @@
 cask "hopkeeper@beta" do
-  version "1.2.0-beta.9"
-  sha256 "ddbb6be9593c7ecbe2ff3bdd55398f8cf654d379e62e370bb48ea95f4fbcaac3"
+  version "1.2.0-beta.10"
+  sha256 "6f9ab367630c14727bb222aaaec22613dea43fceb90078b8d93d078aabae5e03"
 
   url "https://github.com/Hopkeeper/homebrew-hopkeeper/releases/download/v#{version}/hopkeeper-#{version}-universal.dmg"
   name "Hopkeeper"
